@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --color-indigo-brand: #1E3A8A;
+  --color-teal-brand: #14B8A6;
+  --color-cream-brand: #FAFAF9;
+  --color-charcoal: #1F2937;
+}
+
+/* Global background + text color */
+html, body {
+  background-color: #FAFAF9; /* cream */
+  color: #1F2937; /* charcoal */
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom fonts */
+.font-display {
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+.font-body {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
